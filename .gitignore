@@ -13,3 +13,6 @@
 *.mkv
 *.flv
 *.wmv
+
+# Ignore virtual environment
+venv/
